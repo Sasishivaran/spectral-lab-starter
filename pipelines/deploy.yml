@@ -1,0 +1,8 @@
+# starter pipeline missing required field
+stages:
+  - deploy
+
+deploy_to_staging:
+  stage: deploy
+  script:
+    - echo "Deploying..."
